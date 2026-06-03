@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://muhammad-ismail11.github.io/muhammad-ismail-academic-homepage/sitemap.xml
